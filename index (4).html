@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#6a3df0">
+<title>Abigail’s Brain Test 🧠💜</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🧠%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2b1650;--ui:'Fredoka','Nunito','Segoe UI Rounded',system-ui,sans-serif;--hand:'Caveat','Bradley Hand',cursive}
+*{box-sizing:border-box;margin:0}
+html,body{min-height:100%}
+body{font-family:var(--ui);color:var(--ink);background:linear-gradient(160deg,#6a3df0,#b04ae8 55%,#ff7ab8) fixed;min-height:100svh;display:flex;align-items:center;justify-content:center;
+padding:calc(70px + env(safe-area-inset-top,0px)) 14px calc(30px + env(safe-area-inset-bottom,0px));overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+.bl{position:fixed;border-radius:50%;background:rgba(255,255,255,.12);animation:fl 9s ease-in-out infinite alternate;pointer-events:none}
+@keyframes fl{to{transform:translate(30px,-40px) scale(1.1)}}
+.top{position:fixed;top:0;left:0;right:0;padding:calc(12px + env(safe-area-inset-top,0px)) 18px 8px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-weight:600;z-index:5}
+.dots{display:flex;gap:6px}.dots i{width:14px;height:14px;border-radius:50%;background:rgba(255,255,255,.3);transition:.4s}.dots i.on{background:#ffe14d;box-shadow:0 0 10px #ffe14d;transform:scale(1.15)}
+.card{position:relative;width:min(460px,100%);background:#fff;border-radius:28px;padding:56px 22px 24px;box-shadow:0 10px 0 rgba(0,0,0,.18),0 30px 60px rgba(30,0,80,.4);margin-top:40px}
+.mas{position:absolute;left:50%;top:-44px;margin-left:-48px;width:96px;height:78px;border-radius:50% 50% 46% 46%;background:radial-gradient(circle at 35% 30%,#ffc2dc,#ff7ab8);box-shadow:0 6px 0 rgba(0,0,0,.18);animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.e{position:absolute;top:30px;left:26px;width:11px;height:15px;background:var(--ink);border-radius:50%;animation:bk 4s infinite}.e.r{left:auto;right:26px}
+@keyframes bk{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.m{position:absolute;left:50%;bottom:16px;width:22px;height:11px;margin-left:-11px;border-bottom:4px solid var(--ink);border-radius:0 0 22px 22px}
+.happy .m{width:30px;height:15px;margin-left:-15px;background:var(--ink)}.sad .m{border-bottom:0;border-top:4px solid var(--ink);border-radius:22px 22px 0 0;bottom:14px}.sad{animation:sk .5s}
+@keyframes sk{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+#b.in{animation:in .6s cubic-bezier(.2,1.2,.4,1)}@keyframes in{from{opacity:0;transform:translateY(22px) scale(.97)}}
+h1,h2{font-weight:700;color:#5b2bd6;line-height:1.15;margin-bottom:.7rem;text-align:center}h1{font-size:2rem}h2{font-size:1.45rem}
+p{line-height:1.5;margin-bottom:.7rem;text-align:center}.sm{font-size:.9rem;opacity:.75}.tag{font-weight:600;color:#ff5c8a;font-size:.95rem}
+.opt{display:block;width:100%;margin:.6rem 0;padding:.85rem 1rem;border:0;border-radius:16px;font:700 1.1rem var(--ui);color:#fff;background:#ff9f1c;cursor:pointer;box-shadow:0 5px 0 rgba(0,0,0,.25);transition:transform .12s,box-shadow .12s}
+.opt:active{transform:translateY(4px);box-shadow:0 1px 0 rgba(0,0,0,.25)}.opt:focus-visible,.lnk:focus-visible,.env:focus-visible{outline:3px solid #5b2bd6;outline-offset:3px}
+.opt:nth-of-type(2){background:#12b5a6}.opt:nth-of-type(3){background:#ff5c8a}.opt:nth-of-type(4){background:#4d7cfe}.opt:nth-of-type(5){background:#8e5cf0}.opt:nth-of-type(6){background:#f2a900}
+.opt.ok{background:#22c55e!important}.opt.bad{background:#9aa0b4!important;animation:sk .5s}.opt.sel{outline:4px solid #ffe14d}.opt.nxt{background:#2b1650!important}
+.lnk{display:block;margin:.4rem auto 0;background:none;border:0;font:600 1rem var(--ui);color:#7a5ac8;text-decoration:underline;cursor:pointer}
+textarea{width:100%;margin-top:.4rem;padding:.7rem;min-height:66px;border:2px solid #e3d8ff;border-radius:14px;font:1rem var(--ui);color:var(--ink);resize:vertical}
+#fb{min-height:1.5em;font-weight:600}
+.big{font-size:3rem;text-align:center}
+.env{position:relative;display:block;width:min(280px,76%);height:180px;margin:1rem auto;cursor:pointer;background:none;border:0;padding:0}
+.eb{position:absolute;inset:0;border-radius:6px;background:linear-gradient(160deg,#CDBDF8,#9A7BE0);box-shadow:0 14px 28px -10px rgba(80,40,160,.6)}
+.ef{position:absolute;left:0;right:0;top:0;height:60%;background:linear-gradient(#B79BE8,#8A68D8);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform 1s,z-index 0s .5s;z-index:3}
+.env.open .ef{transform:rotateX(180deg);z-index:0}.seal{position:absolute;left:50%;top:46%;margin:-14px;z-index:4;font-size:28px;transition:opacity .5s}.env.open .seal{opacity:0}
+.paper{max-height:0;opacity:0;overflow:hidden;transition:max-height 2.6s,opacity 1.6s .4s;background:linear-gradient(#FFFEFB,#FBF1FF);border-radius:4px 20px 20px 4px;box-shadow:inset 6px 0 0 rgba(155,107,240,.3),0 14px 30px -16px rgba(80,40,160,.6)}
+.paper.open{max-height:1800px;opacity:1}.paper div{padding:1.3rem 1.1rem 1.3rem 1.6rem;font:500 1.4rem/1.45 var(--hand);text-align:left}.paper p{text-align:left;margin-bottom:.7rem}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:50}
+@media (prefers-reduced-motion:reduce){.mas,.bl,.e{animation:none}}
+</style>
+</head>
+<body>
+<i class="bl" style="width:220px;height:220px;left:-60px;top:12%"></i><i class="bl" style="width:150px;height:150px;right:-30px;top:55%;animation-delay:-3s"></i><i class="bl" style="width:90px;height:90px;left:20%;bottom:6%;animation-delay:-5s"></i>
+<div class="top"><span>🧠 Brain Test</span><div class="dots" id="dots" aria-hidden="true"></div><b id="sc">⭐ 0</b></div>
+<div class="card"><div class="mas" id="mas" aria-hidden="true"><i class="e"></i><i class="e r"></i><b class="m"></b></div><div id="b"></div></div>
+<canvas id="cv" aria-hidden="true"></canvas>
+<script>
+(function(){
+'use strict';
+const NAME='Abigail',FROM='';/* FROM = your name, signs the letter */
+const FORM='';/* Formspree form ID, e.g. 'xyzabcde' from https://formspree.io/f/xyzabcde */
+const $=id=>document.getElementById(id),b=$('b');
+const TR=[{q:'A farmer has 17 sheep. All but 9 run away. How many are left?',o:['8','9','17','0'],c:1,e:'“All but 9” means 9 stay. Sneaky! 🐑'},
+{q:'Which weighs more: 1 kg of feathers or 1 kg of bricks?',o:['Feathers','Bricks','They weigh the same','Depends on the bird'],c:2,e:'1 kg is 1 kg. Classic trick! 🪶🧱'},
+{q:'How many months have 28 days?',o:['1','2','6','All 12'],c:3,e:'Every month has at least 28 days. 😏'}];
+const HQ=[{q:'What is your biggest trauma?',note:'Only share what feels comfortable. You can skip this one. 💜',o:['Heartbreak 💔','Betrayal / trust issues','Family stuff','Losing someone','Failure and pressure','I’d rather not say 🙂']},
+{q:'How long have you been single?',o:['Just recently','A few months','About a year','Years already 😅','Single and thriving ✨','Prefer not to say']},
+{q:'If you got a chance to be in a relationship again, what would it be like?',o:['Someone who makes me laugh','Someone patient and kind','Someone who’s really there','Slow and sincere, no rush','Not ready yet, and that’s okay']}];
+const ST=[...TR.map(t=>({t:1,...t})),...HQ.map(h=>({t:0,...h}))];
+let score=0,ans=[];
+$('dots').innerHTML=ST.map(()=>'<i></i>').join('');
+function view(h){b.innerHTML=h;b.classList.remove('in');void b.offsetWidth;b.classList.add('in')}
+function dots(n){[...$('dots').children].forEach((d,i)=>d.classList.toggle('on',i<n));$('sc').textContent='⭐ '+score}
+let mt;function mood(m){const e=$('mas');e.className='mas '+m;clearTimeout(mt);mt=setTimeout(()=>e.className='mas',1600)}
+function intro(){score=0;ans=[];dots(0);view(`<h1>Hi ${NAME} 👋</h1><p>Ready for a tiny brain test? Three tricky ones first, then three “just for fun” questions with no wrong answers.</p><p class="sm">🔒 Your answers stay on your phone. They’re only sent if you choose to tap “send” at the very end.</p><button class="opt" id="st">Start 🧠</button>`);$('st').onclick=()=>step(0)}
+function step(i){if(i>=ST.length)return result();const s=ST[i];dots(i);
+if(s.t){view(`<p class="tag">Brain test ${i+1}/3</p><h2>${s.q}</h2>${s.o.map((o,k)=>`<button class="opt" data-k="${k}">${o}</button>`).join('')}<p id="fb"></p><button class="opt nxt" id="nx" style="display:none">Next ➜</button>`);
+let done=0;const bt=[...b.querySelectorAll('[data-k]')];
+bt.forEach((x,k)=>x.onclick=()=>{if(done)return;done=1;if(k===s.c){score++;x.classList.add('ok');mood('happy');confetti();$('fb').textContent='Correct! '+s.e}else{x.classList.add('bad');bt[s.c].classList.add('ok');mood('sad');$('fb').textContent='Oops! '+s.e}dots(i+1);$('nx').style.display='block'});
+$('nx').onclick=()=>step(i+1)}
+else{view(`<p class="tag">Just for fun 💜</p><h2>${s.q}</h2>${s.note?`<p class="sm">${s.note}</p>`:''}${s.o.map(o=>`<button class="opt chip">${o}</button>`).join('')}<textarea id="tx" placeholder="Or say it in your own words (optional)" maxlength="300" aria-label="Your own words"></textarea><button class="opt nxt" id="nx">Next ➜</button><button class="lnk" id="sk">Skip this one</button>`);
+let pick='';const ch=[...b.querySelectorAll('.chip')];
+ch.forEach(c=>c.onclick=()=>{ch.forEach(x=>x.classList.remove('sel'));c.classList.add('sel');pick=c.textContent;mood('happy')});
+$('nx').onclick=()=>{ans.push({q:s.q,a:pick,t:$('tx').value.trim()});step(i+1)};$('sk').onclick=()=>{ans.push({q:s.q,a:'(skipped)',t:''});step(i+1)}}}
+function result(){dots(ST.length);const T=['Certified dreamer ☁️ (that’s cute)','Cute tries 😄','Sharp brain! 🧠','Genius mode 🧠✨'][score];mood('happy');confetti();
+view(`<div class="big">🏆</div><h1>Brain score: ${score}/3</h1><h2>${T}</h2><p>Heart reading: <b>brave, real, and a little bit mysterious 💜</b></p><p class="sm">Thanks for playing, ${NAME}. There’s one more thing…</p><button class="opt" id="lt">Open your letter 💌</button>`);$('lt').onclick=letter}
+function letter(){view(`<h2>A little letter 💌</h2><button class="env" id="env" aria-label="Open the envelope"><div class="eb"></div><div class="seal">💜</div><div class="ef"></div></button><p class="sm" id="eh">Tap the envelope</p>
+<div class="paper" id="pp"><div><p>Hi ${NAME},</p><p>We met last night, and I’ve been smiling a little since. I’m not usually this bold, so I made you this silly little test instead of overthinking a message. HAHAHA. 😅</p>
+<p>Honestly, I don’t know you well yet, and I don’t want to pretend I do. What I noticed was simple: kalmado nimong presensya, ug nindot kaayo imong smile.</p>
+<p>About those serious questions: you don’t owe me any answers. Keep them, skip them, or tell me someday if you ever feel like it. I’d just like to actually know you, one slow conversation at a time.</p>
+<p>No pressure, no expectations. If it’s not your thing, that’s totally okay too. Salamat gihapon for the good vibes last night.</p>
+<p>P.S. Did you beat my brain-test score? 😏</p><p>— ${FROM||'Someone who met you last night'} 💜</p></div></div>
+<div id="end" style="display:none">${FORM?`<p class="sm">Totally optional. Tapping this sends your answers (and only your answers) to ${FROM||'the person who made this'} one time.</p><button class="opt" id="sd">Send my answers 💌</button>`:''}<button class="opt" id="cp">Copy my answers (optional)</button><textarea id="ta" readonly style="display:none" aria-label="Your answers"></textarea><button class="opt nxt" id="pa">Play again 🔁</button></div>`);
+$('env').onclick=()=>{const e=$('env');if(e.classList.contains('open'))return;e.classList.add('open');$('eh').textContent='';confetti();
+setTimeout(()=>{$('pp').classList.add('open');$('pp').scrollIntoView({behavior:'smooth',block:'center'})},900);setTimeout(()=>{$('end').style.display='block'},4200)};
+const txt=()=>`${NAME}'s answers (brain score ${score}/3)\n`+ans.map(x=>`• ${x.q}\n  ${[x.a,x.t].filter(Boolean).join(' / ')||'(no answer)'}`).join('\n');
+if(FORM)$('sd').onclick=()=>{const d=$('sd');d.disabled=true;d.textContent='Sending…';
+fetch('https://formspree.io/f/'+FORM,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:NAME,score:score+'/3',answers:txt(),_subject:NAME+' finished your brain test 💜'})})
+.then(r=>{if(!r.ok)throw 0;d.textContent='Sent 💜 Thank you!';confetti()}).catch(()=>{d.disabled=false;d.textContent='Couldn’t send. Tap to try again';});};
+$('cp').onclick=()=>{const t=txt();
+const ok=()=>$('cp').textContent='Copied 💜 paste it wherever you like',bad=()=>{$('ta').value=t;$('ta').style.display='block';$('ta').select()};
+navigator.clipboard?navigator.clipboard.writeText(t).then(ok,bad):bad()};$('pa').onclick=intro}
+/* confetti */
+const cv=$('cv'),cx=cv.getContext('2d');let K=[],run=0;
+function confetti(){const W=cv.width=innerWidth,H=cv.height=innerHeight;for(let i=0;i<46;i++)K.push({x:W/2,y:H*.45,vx:(Math.random()-.5)*12,vy:-Math.random()*12-2,r:Math.random()*6,vr:Math.random()*.3,c:['#ffe14d','#ff5c8a','#12b5a6','#4d7cfe','#fff'][i%5],l:1});if(!run){run=1;fr()}}
+function fr(){cx.clearRect(0,0,cv.width,cv.height);K=K.filter(p=>p.l>0);K.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.35;p.r+=p.vr;p.l-=.014;cx.save();cx.globalAlpha=Math.max(p.l,0);cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-4,-2,9,5);cx.restore()});K.length?requestAnimationFrame(fr):(run=0,cx.clearRect(0,0,cv.width,cv.height))}
+intro();
+})();
+</script>
+</body>
+</html>
